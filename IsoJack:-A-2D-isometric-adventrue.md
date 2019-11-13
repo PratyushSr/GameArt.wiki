@@ -1,4 +1,5 @@
 Welcome to the IsoJack wiki!
+
 IsoJack is a 2D isometric RPG created by The Spoiled Brats That Are Group 10, for the COSC 4348 Game Art and Animation Class
 
 Iso Jack takes place in the magical world of Eternia, a world filled with powerful artifacts that influence the course of nature.
